@@ -44,7 +44,7 @@ export type CreateInvoiceFormData = {
       shipped?: number;
       billed?: number;
     };
-    per?: "PCS";
+    per?: "PCS" | "KGS";
     rate?: number;
   }[];
 

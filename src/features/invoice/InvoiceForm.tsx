@@ -514,6 +514,7 @@ export function InvoiceForm({
                           </FormControl>
                           <SelectContent>
                             <SelectItem value="PCS">PCS</SelectItem>
+                            <SelectItem value="KGS">KGS</SelectItem>
                             <SelectItem value="%">%</SelectItem>
                           </SelectContent>
                         </Select>

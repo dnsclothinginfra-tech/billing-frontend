@@ -46,7 +46,7 @@ export const createInvoiceSchema = z.object({
         shipped: z.number().optional(),
         billed: z.number().optional(),
       }).optional(),
-      per: z.literal("PCS").optional(),
+      per: z.enum(["PCS", "KGS"]).optional(),
       rate: z.number().min(0).optional(),
     })
   ).optional(),
