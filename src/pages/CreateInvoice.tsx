@@ -77,8 +77,9 @@ export default function CreateInvoice() {
 
       // 1️⃣ Create invoice
       const payload = mapFormToCreateInvoiceDto(data);
+      console.log('🔥 Before API call');
       const response = await createInvoice(payload);
-
+      console.log('🔥 After API call', response);
       const invoiceId = response.data._id;
       const invoiceNumber = response.data.invoiceNumber;
 
