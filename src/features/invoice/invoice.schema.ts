@@ -13,10 +13,17 @@ const sizeSchema = z.object({
 });
 
 const colorBreakDownSchema = z.object({
-  color: z.string(),
+  color: z.string().optional(),
+  customColor: z.string().min(2).optional(),
   sizes: z.array(sizeSchema).min(1),
   totalQuantity: z.number().min(0),
-});
+}).refine(
+  (data) => !!data.color || !!data.customColor,
+  {
+    message: "Either select a color or enter a custom color",
+    path: ["color"],
+  }
+);
 
 export const createInvoiceSchema = z.object({
   billType: z.enum(["INTRA_STATE", "INTER_STATE"]),
@@ -39,10 +46,10 @@ export const createInvoiceSchema = z.object({
         productName: z.string(),
         colorBreakDown: z.array(colorBreakDownSchema).min(1),
       }),
-      hsnCode: z.string(),
+      hsnCode: z.string().min(1, "HSN Code required"),
       quantity: z.object({
-        shipped: z.number(),
-        billed: z.number(),
+        shipped: z.number().min(1, "Shipped require"),
+        billed: z.number().min(1, "Billed required"),
       }),
       per: z.literal("PCS"),
       rate: z.number().min(0),

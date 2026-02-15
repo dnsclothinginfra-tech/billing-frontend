@@ -7,3 +7,9 @@ export const createInvoice = async (payload: CreateInvoicePayload) => {
   const response = await api.post("/create", payload);
   return response.data;
 };
+
+export const downloadInvoicePdf = async (invoiceId: string) => {
+  return api.get(`/${invoiceId}/pdf`, {
+    responseType: "blob",
+  });
+}

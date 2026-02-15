@@ -68,7 +68,7 @@ export function AppSidebar() {
             <Receipt className="h-5 w-5" />
           </div>
           <div className="flex flex-col">
-            <span className="text-sm font-semibold text-sidebar-foreground">InvoicePro</span>
+            <span className="text-sm font-semibold text-sidebar-foreground">DNS Clothing Invoice</span>
             <span className="text-xs text-sidebar-muted">Business Billing</span>
           </div>
         </Link>
@@ -105,10 +105,10 @@ export function AppSidebar() {
       <SidebarFooter className="p-4 border-t border-sidebar-border">
         <div className="flex items-center gap-3">
           <div className="flex h-8 w-8 items-center justify-center rounded-full bg-sidebar-accent text-sidebar-accent-foreground text-sm font-medium">
-            JP
+            DNS
           </div>
           <div className="flex flex-col">
-            <span className="text-sm font-medium text-sidebar-foreground">John Parker</span>
+            <span className="text-sm font-medium text-sidebar-foreground">Sukant</span>
             <span className="text-xs text-sidebar-muted">Administrator</span>
           </div>
         </div>

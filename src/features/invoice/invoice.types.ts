@@ -30,9 +30,10 @@ export type CreateInvoiceFormData = {
       productName: string;
       colorBreakDown: {
         color: string;
+        customColor?: string;
         sizes: {
           size: string;
-          quantity: number;
+          quantity: number | "";
         }[];
         totalQuantity: number;
       }[];
@@ -45,4 +46,6 @@ export type CreateInvoiceFormData = {
     per: "PCS";
     rate: number;
   }[];
+
+  hasShipping: boolean;
 };
