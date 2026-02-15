@@ -1,18 +1,18 @@
 export type CreateInvoiceFormData = {
   billType: "INTRA_STATE" | "INTER_STATE";
   invoiceNumber?: string;
-  dueDate: Date;
+  dueDate?: Date;
 
-  buyerName: string;
-  buyerGstin: string;
-  buyerPhone: string;
+  buyerName?: string;
+  buyerGstin?: string;
+  buyerPhone?: string;
   buyerEmail?: string;
 
-  buyerAddress: {
-    street: string;
-    city: string;
-    state: string;
-    pincode: string;
+  buyerAddress?: {
+    street?: string;
+    city?: string;
+    state?: string;
+    pincode?: string;
   };
 
   shippingName?: string;
@@ -20,32 +20,32 @@ export type CreateInvoiceFormData = {
   shippingPhone?: string;
   shippingEmail?: string;
   shippingAddress?: {
-    street: string;
-    city: string;
-    state: string;
-    pincode: string;
+    street?: string;
+    city?: string;
+    state?: string;
+    pincode?: string;
   };
 
-  items: {
-    description: {
-      productName: string;
-      colorBreakDown: {
-        color: string;
+  items?: {
+    description?: {
+      productName?: string;
+      colorBreakDown?: {
+        color?: string;
         customColor?: string;
-        sizes: {
-          size: string;
-          quantity: number | "";
+        sizes?: {
+          size?: string;
+          quantity?: number | "";
         }[];
-        totalQuantity: number;
+        totalQuantity?: number;
       }[];
     };
-    hsnCode: string;
-    quantity: {
-      shipped: number;
-      billed: number;
+    hsnCode?: string;
+    quantity?: {
+      shipped?: number;
+      billed?: number;
     };
-    per: "PCS";
-    rate: number;
+    per?: "PCS";
+    rate?: number;
   }[];
 
   hasShipping: boolean;

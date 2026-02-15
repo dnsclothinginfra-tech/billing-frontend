@@ -70,7 +70,7 @@ export function InvoiceForm({
               name="billType"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Bill Type</FormLabel>
+                  <FormLabel>Bill Type (Optional)</FormLabel>
                   <Select value={field.value} onValueChange={field.onChange}>
                     <FormControl>
                       <SelectTrigger>
@@ -93,7 +93,7 @@ export function InvoiceForm({
               name="dueDate"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Due Date</FormLabel>
+                  <FormLabel>Due Date (Optional)</FormLabel>
                   <FormControl>
                     <Input
                       type="date"
@@ -124,7 +124,7 @@ export function InvoiceForm({
               name="buyerName"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Buyer Name</FormLabel>
+                  <FormLabel>Buyer Name (Optional)</FormLabel>
                   <FormControl>
                     <Input {...field} />
                   </FormControl>
@@ -139,7 +139,7 @@ export function InvoiceForm({
               name="buyerGstin"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>GSTIN</FormLabel>
+                  <FormLabel>GSTIN (Optional)</FormLabel>
                   <FormControl>
                     <Input {...field} />
                   </FormControl>
@@ -154,7 +154,7 @@ export function InvoiceForm({
               name="buyerPhone"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Phone</FormLabel>
+                  <FormLabel>Phone (Optional)</FormLabel>
                   <FormControl>
                     <Input {...field} />
                   </FormControl>
@@ -184,7 +184,7 @@ export function InvoiceForm({
               name="buyerAddress.street"
               render={({ field }) => (
                 <FormItem className="sm:col-span-2">
-                  <FormLabel>Street</FormLabel>
+                  <FormLabel>Street (Optional)</FormLabel>
                   <FormControl>
                     <Input {...field} />
                   </FormControl>
@@ -199,7 +199,7 @@ export function InvoiceForm({
               name="buyerAddress.city"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>City</FormLabel>
+                  <FormLabel>City (Optional)</FormLabel>
                   <FormControl>
                     <Input {...field} />
                   </FormControl>
@@ -214,7 +214,7 @@ export function InvoiceForm({
               name="buyerAddress.state"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>State</FormLabel>
+                  <FormLabel>State (Optional)</FormLabel>
                   <FormControl>
                     <Input {...field} />
                   </FormControl>
@@ -229,7 +229,7 @@ export function InvoiceForm({
               name="buyerAddress.pincode"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Pincode</FormLabel>
+                  <FormLabel>Pincode (Optional)</FormLabel>
                   <FormControl>
                     <Input {...field} />
                   </FormControl>
@@ -304,7 +304,7 @@ export function InvoiceForm({
                 name="shippingName"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Shipping Name</FormLabel>
+                    <FormLabel>Shipping Name (Optional)</FormLabel>
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
@@ -319,7 +319,7 @@ export function InvoiceForm({
                 name="shippingGstin"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>GSTIN</FormLabel>
+                    <FormLabel>GSTIN (Optional)</FormLabel>
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
@@ -334,7 +334,7 @@ export function InvoiceForm({
                 name="shippingPhone"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Phone</FormLabel>
+                    <FormLabel>Phone (Optional)</FormLabel>
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
@@ -349,7 +349,7 @@ export function InvoiceForm({
                 name="shippingEmail"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Email</FormLabel>
+                    <FormLabel>Email (Optional)</FormLabel>
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
@@ -364,7 +364,7 @@ export function InvoiceForm({
                 name="shippingAddress.street"
                 render={({ field }) => (
                   <FormItem className="sm:col-span-2">
-                    <FormLabel>Street</FormLabel>
+                    <FormLabel>Street (Optional)</FormLabel>
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
@@ -379,7 +379,7 @@ export function InvoiceForm({
                 name="shippingAddress.city"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>City</FormLabel>
+                    <FormLabel>City (Optional)</FormLabel>
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
@@ -394,7 +394,7 @@ export function InvoiceForm({
                 name="shippingAddress.state"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>State</FormLabel>
+                    <FormLabel>State (Optional)</FormLabel>
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
@@ -409,7 +409,7 @@ export function InvoiceForm({
                 name="shippingAddress.pincode"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Pincode</FormLabel>
+                    <FormLabel>Pincode (Optional)</FormLabel>
                     <FormControl>
                       <Input {...field} />
                     </FormControl>
@@ -451,7 +451,7 @@ export function InvoiceForm({
                     name={`items.${index}.description.productName`}
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Product Name</FormLabel>
+                        <FormLabel>Product Name (Optional)</FormLabel>
                         <FormControl>
                           <Input {...field} />
                         </FormControl>
@@ -465,7 +465,7 @@ export function InvoiceForm({
                     name={`items.${index}.hsnCode`}
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>HSN Code</FormLabel>
+                        <FormLabel>HSN Code (Optional)</FormLabel>
                         <FormControl>
                           <Input {...field} />
                         </FormControl>
@@ -482,7 +482,7 @@ export function InvoiceForm({
                     name={`items.${index}.rate`}
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Rate</FormLabel>
+                        <FormLabel>Rate (Optional)</FormLabel>
                         <FormControl>
                           <Input
                             type="number"
@@ -505,7 +505,7 @@ export function InvoiceForm({
                     name={`items.${index}.per`}
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Per</FormLabel>
+                        <FormLabel>Per (Optional)</FormLabel>
                         <Select value={field.value} onValueChange={field.onChange}>
                           <FormControl>
                             <SelectTrigger>
@@ -531,7 +531,7 @@ export function InvoiceForm({
                     name={`items.${index}.quantity.shipped`}
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Shipped Quantity</FormLabel>
+                        <FormLabel>Shipped Quantity (Optional)</FormLabel>
                         <FormControl>
                           <Input
                             type="number"
@@ -553,7 +553,7 @@ export function InvoiceForm({
                     name={`items.${index}.quantity.billed`}
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Billed Quantity</FormLabel>
+                        <FormLabel>Billed Quantity (Optional)</FormLabel>
                         <FormControl>
                           <Input
                             type="number"
