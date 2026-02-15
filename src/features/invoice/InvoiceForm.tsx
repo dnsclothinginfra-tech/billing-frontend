@@ -427,7 +427,19 @@ export function InvoiceForm({
             {/* ================= ITEM BASIC DETAILS ================= */}
             <Card>
               <CardHeader>
-                <CardTitle>Product Details</CardTitle>
+                <CardTitle className="flex items-center justify-between">
+                  <span>Product {index + 1}</span>
+                  {fields.length > 1 && (
+                    <Button
+                      type="button"
+                      variant="destructive"
+                      size="sm"
+                      onClick={() => remove(index)}
+                    >
+                      Remove Product
+                    </Button>
+                  )}
+                </CardTitle>
               </CardHeader>
 
               <CardContent className="space-y-4">
@@ -562,7 +574,7 @@ export function InvoiceForm({
             </Card>
 
             {/* ================= COLOR BREAKDOWN ================= */}
-            <Card>
+            < Card >
               <CardHeader>
                 <CardTitle>Color Breakdown</CardTitle>
               </CardHeader>
@@ -575,13 +587,58 @@ export function InvoiceForm({
               </CardContent>
             </Card>
           </div>
-        ))}
+        ))
+        }
+
+        {/* ================= ADD PRODUCT BUTTON ================= */}
+        <Button
+          type="button"
+          variant="outline"
+          onClick={() =>
+            append({
+              description: {
+                productName: "",
+                colorBreakDown: [
+                  {
+                    color: "",
+                    sizes: [
+                      { size: "S", quantity: 0 },
+                      { size: "M", quantity: 0 },
+                      { size: "L", quantity: 0 },
+                      { size: "XL", quantity: 0 },
+                      { size: "2XL", quantity: 0 },
+                      { size: "3XL", quantity: 0 },
+                      { size: "4XL", quantity: 0 },
+                      { size: "5XL", quantity: 0 },
+                      { size: "7XL", quantity: 0 },
+                      { size: "8XL", quantity: 0 },
+                      { size: "9XL", quantity: 0 },
+                      { size: "10XL", quantity: 0 },
+                      { size: "11XL", quantity: 0 },
+                      { size: "12XL", quantity: 0 },
+                    ],
+                    totalQuantity: 0,
+                  },
+                ],
+              },
+              hsnCode: "",
+              quantity: {
+                shipped: 0,
+                billed: 0,
+              },
+              per: "PCS",
+              rate: 0,
+            })
+          }
+        >
+          + Add Product
+        </Button>
 
         {/* ================= SUBMIT ================= */}
         <Button type="submit" disabled={isSubmitting}>
           {isSubmitting ? "Creating..." : "Create Invoice"}
         </Button>
-      </form>
-    </Form>
+      </form >
+    </Form >
   );
 }
