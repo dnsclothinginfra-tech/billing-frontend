@@ -49,6 +49,21 @@ export function InvoiceForm({
           </CardHeader>
           <CardContent className="grid gap-4 sm:grid-cols-2">
 
+            {/* Invoice Number */}
+            <FormField
+              control={form.control}
+              name="invoiceNumber"
+              render={({ field }) => (
+                <FormItem>
+                  <FormLabel>Invoice Number (Optional)</FormLabel>
+                  <FormControl>
+                    <Input placeholder="INV-001" {...field} />
+                  </FormControl>
+                  <FormMessage />
+                </FormItem>
+              )}
+            />
+
             {/* Bill Type */}
             <FormField
               control={form.control}
@@ -95,7 +110,7 @@ export function InvoiceForm({
 
           </CardContent>
         </Card>
-        
+
         {/* ================= BUYER DETAILS ================= */}
         <Card>
           <CardHeader>
@@ -225,7 +240,7 @@ export function InvoiceForm({
 
           </CardContent>
         </Card>
-        
+
         {/* ================= SHIPPING DETAILS (OPTIONAL) ================= */}
         <Card>
           <CardHeader>
@@ -406,7 +421,7 @@ export function InvoiceForm({
             </CardContent>
           )}
         </Card>
-        
+
         {fields.map((item, index) => (
           <div key={item.id} className="space-y-6">
             {/* ================= ITEM BASIC DETAILS ================= */}
@@ -545,7 +560,7 @@ export function InvoiceForm({
                 </div>
               </CardContent>
             </Card>
-            
+
             {/* ================= COLOR BREAKDOWN ================= */}
             <Card>
               <CardHeader>
@@ -562,7 +577,7 @@ export function InvoiceForm({
           </div>
         ))}
 
-                {/* ================= SUBMIT ================= */}
+        {/* ================= SUBMIT ================= */}
         <Button type="submit" disabled={isSubmitting}>
           {isSubmitting ? "Creating..." : "Create Invoice"}
         </Button>

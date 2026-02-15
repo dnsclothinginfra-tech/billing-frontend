@@ -27,6 +27,7 @@ const colorBreakDownSchema = z.object({
 
 export const createInvoiceSchema = z.object({
   billType: z.enum(["INTRA_STATE", "INTER_STATE"]),
+  invoiceNumber: z.string().optional(),
   dueDate: z.date(),
 
   buyerName: z.string().min(1, "Buyer name required"),

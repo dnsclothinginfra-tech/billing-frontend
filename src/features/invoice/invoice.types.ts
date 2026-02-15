@@ -1,5 +1,6 @@
 export type CreateInvoiceFormData = {
   billType: "INTRA_STATE" | "INTER_STATE";
+  invoiceNumber?: string;
   dueDate: Date;
 
   buyerName: string;
