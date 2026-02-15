@@ -17,7 +17,7 @@ import {
 } from "@/components/ui/select";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
-import { CreateInvoiceFormData } from "./invoice.types"; 
+import { CreateInvoiceFormData } from "./invoice.types";
 
 const SIZES = ["S", "M", "L", "XL", "2XL", "3XL", "4XL", "5XL", "7XL", "8XL", "9XL", "10XL", "11XL", "12XL"];
 const COLORS = ["BLACK", "WHITE", "BLUE", "RED", "GREEN"];
@@ -38,10 +38,10 @@ export function ColorBreakdownInput({ form, itemIndex }: Props) {
     name: `items.${itemIndex}.description.colorBreakDown`,
   });
 
-    const overallQuantity = (colorBreakDowns ?? []).reduce(
-      (sum, color) => sum + (Number(color?.totalQuantity) || 0),
-      0
-    );
+  const overallQuantity = (colorBreakDowns ?? []).reduce(
+    (sum, color) => sum + (Number(color?.totalQuantity) || 0),
+    0
+  );
 
   return (
     <div className="space-y-4">
@@ -54,7 +54,7 @@ export function ColorBreakdownInput({ form, itemIndex }: Props) {
             append({
               color: undefined,
               customColor: undefined,
-              sizes: SIZES.map((s) => ({ size: s, quantity: 0 })),
+              sizes: SIZES.map((s) => ({ size: s, quantity: "" })),
               totalQuantity: 0,
             })
           }
@@ -104,7 +104,7 @@ function ColorBlock({
 
   const colorPath = `items.${itemIndex}.description.colorBreakDown.${colorIndex}.color` as const;
 
-  const customColorPath =`items.${itemIndex}.description.colorBreakDown.${colorIndex}.customColor` as const;
+  const customColorPath = `items.${itemIndex}.description.colorBreakDown.${colorIndex}.customColor` as const;
 
   const [color, customColor] = useWatch({
     control: form.control,
@@ -150,15 +150,15 @@ function ColorBlock({
           render={({ field }) => (
             <FormItem>
               <FormLabel>Color</FormLabel>
-              <Select value={field.value} disabled={usingCustom} onValueChange={(val)=>{
+              <Select value={field.value} disabled={usingCustom} onValueChange={(val) => {
                 field.onChange(val);
                 form.setValue(customColorPath, undefined, {
-                    shouldDirty: true,
+                  shouldDirty: true,
                 });
               }}>
                 <FormControl>
                   <SelectTrigger className="w-40">
-                    <SelectValue placeholder="Select color"/>
+                    <SelectValue placeholder="Select color" />
                   </SelectTrigger>
                 </FormControl>
                 <SelectContent>
@@ -178,7 +178,7 @@ function ColorBlock({
           control={form.control}
           name={customColorPath}
           render={({ field }) => (
-            <FormItem className = "w-40">
+            <FormItem className="w-40">
               <FormLabel>Custom Color</FormLabel>
               <FormControl>
                 <Input
@@ -238,7 +238,7 @@ function ColorBlock({
             <FormItem>
               <FormLabel>Total Quantity</FormLabel>
               <FormControl>
-                <Input {...field} readOnly className="bg-muted font-semibold"/>
+                <Input {...field} readOnly className="bg-muted font-semibold" />
               </FormControl>
             </FormItem>
           )}

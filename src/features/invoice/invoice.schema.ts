@@ -9,7 +9,7 @@ const addressSchema = z.object({
 
 const sizeSchema = z.object({
   size: z.string().optional(),
-  quantity: z.number().min(0).optional(),
+  quantity: z.number().min(0).or(z.literal("")).optional(),
 });
 
 const colorBreakDownSchema = z.object({
